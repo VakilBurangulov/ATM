@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ATM/ATM.vcxproj" Id="d034783f-ce3c-4458-a728-49af629b9966" />
+</Solution>
